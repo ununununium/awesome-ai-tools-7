@@ -76,6 +76,7 @@ A curated list of AI/LLM-related tools, services, developer resources, and more.
 - **[modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers)** – Protocol-driven servers for building AI context-based solutions.  
 - **[mufeedvh/code2prompt](https://github.com/mufeedvh/code2prompt)** – CLI tool that converts codebases into a single LLM prompt with token counting.  
 - **[executeautomation/mcp-playwright](https://github.com/executeautomation/mcp-playwright)** – Playwright + Model Context Protocol to automate browsers & APIs with AI.
+- **[Agent QA](https://github.com/vostride/agent-qa)** – Source-available QA agent for natural-language web and mobile tests, with MCP and coding-agent skills.
 - - **[Cursor Starter Kits (mckaywrigley/mckays-app-template)](https://github.com/mckaywrigley/mckays-app-template)** – Starter kit for building AI apps in Cursor, including best practices and scaffolding.  
 - **[Cursor Context Boundary Document Generation (codeguide.dev)](https://www.codeguide.dev/)** – Resource for generating context boundaries in Cursor for more robust AI references.  
 - **[MCP servers - Cursor Directory](https://cursor.directory/mcp)** – Directory listing of Model Context Protocol servers integrated with Cursor.
