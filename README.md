@@ -79,6 +79,7 @@ A curated list of AI/LLM-related tools, services, developer resources, and more.
 - - **[Cursor Starter Kits (mckaywrigley/mckays-app-template)](https://github.com/mckaywrigley/mckays-app-template)** – Starter kit for building AI apps in Cursor, including best practices and scaffolding.  
 - **[Cursor Context Boundary Document Generation (codeguide.dev)](https://www.codeguide.dev/)** – Resource for generating context boundaries in Cursor for more robust AI references.  
 - **[MCP servers - Cursor Directory](https://cursor.directory/mcp)** – Directory listing of Model Context Protocol servers integrated with Cursor.
+- **[Sofia MCP](https://docs.sofia-post.com/en/developers/mcp-clients)** – Connect an assistant to social accounts for drafting and scheduling posts over Streamable HTTP.
 
 ## Model Hosting
 - **[Together AI](https://www.together.ai/)** – AI Acceleration Cloud for training, inference, and fine-tuning.  
